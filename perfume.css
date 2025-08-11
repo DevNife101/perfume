@@ -1,11 +1,30 @@
 body{
-    background-color: whitesmoke;
+   
+    background-color: rgb(247, 236, 219);
     
 }
 
 .container{
+    background-color: whitesmoke;
     display: flex;
-    
+    width: 80%;
+    margin: auto;
+    margin-bottom: 20%;
+    margin-top: 20%;
+    border-radius:20px ;
+    gap: 10px;
+
+}
+
+img{
+    width: 500px;
+    height: 600px;
+    border-bottom-left-radius: 20px;
+    border-top-left-radius: 20px;
+}
+
+.content{
+    padding: 20px;
 }
 
 .main-header{
@@ -24,6 +43,9 @@ font-family: Georgia, 'Times New Roman', Times, serif;
 .description{
     color: rgb(165, 161, 161);
     font-family:Verdana, Geneva, Tahoma, sans-;
+    text-align:justify;
+    font-size: 20px;
+    font-weight: 400;
 
 }
 
@@ -47,25 +69,33 @@ font-family: Georgia, 'Times New Roman', Times, serif;
 }
 
 .button{
-    
+    text-decoration: none;
+    border: beige;
     color: whitesmoke;
     background-color: rgb(26, 99, 62);
     font-family:Verdana, Geneva, Tahoma, sans-serif;
     font-weight:300 bold;
     border: 20px;
     border-radius: 10px;
-    margin-left:10px ;
-    margin-right: 50rem;
-    padding: 20px 12rem;
-    
-    
+    padding: 20px 15rem;
+    font-size: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+   
 }
 
-.image{
-    background-image:url(image-product.jpg);
-    width: 900px;
-    height: 500px;
+/* .lucide-shopping-cart-icon{
+    margin-right: 10px;
+    margin-top: 6px;
+} */
+
+/* .image{
+    
+    width: 400px;
+    height: 400px;
     
     
 
-}
+} */
